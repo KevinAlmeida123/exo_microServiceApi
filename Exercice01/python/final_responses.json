@@ -1,0 +1,64 @@
+[
+  {
+    "message": "RUOJNOB",
+    "character_count": 7,
+    "trace": [
+      {
+        "service": "service-a",
+        "language": "JavaScript",
+        "info": {
+          "action": "uppercase"
+        },
+        "timestamp": "2025-09-17T21:19:38.061Z"
+      },
+      {
+        "service": "service-b",
+        "language": "Python",
+        "info": {
+          "action": "reverse"
+        },
+        "timestamp": "2025-09-17T17:19:38.083268"
+      },
+      {
+        "service": "service-c",
+        "language": "Python",
+        "info": {
+          "action": "count_chars",
+          "count": "7"
+        },
+        "timestamp": "2025-09-17T17:19:38.598883"
+      }
+    ]
+  },
+  {
+    "message": "!TNEILC MORF DROW OLLEH",
+    "character_count": 23,
+    "trace": [
+      {
+        "service": "service-a",
+        "language": "JavaScript",
+        "info": {
+          "action": "uppercase"
+        },
+        "timestamp": "2025-09-17T21:23:16.128Z"
+      },
+      {
+        "service": "service-b",
+        "language": "Python",
+        "info": {
+          "action": "reverse"
+        },
+        "timestamp": "2025-09-17T17:23:16.136455"
+      },
+      {
+        "service": "service-c",
+        "language": "Python",
+        "info": {
+          "action": "count_chars",
+          "count": "23"
+        },
+        "timestamp": "2025-09-17T17:23:16.653964"
+      }
+    ]
+  }
+]
